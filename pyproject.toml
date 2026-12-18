@@ -4,7 +4,9 @@ version = "0.1.0"
 description = "TCP connect port scanner with service detection for authorized systems and lab environments."
 readme = "README.md"
 requires-python = ">=3.10"
-dependencies = []
+dependencies = [
+    "pytest>=9.2.0",
+]
 
 [project.scripts]
 tcp-scanner = "tcp_scanner.cli:main"
