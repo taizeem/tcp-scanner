@@ -12,7 +12,11 @@ dependencies = [
 tcp-scanner = "tcp_scanner.cli:main"
 
 [dependency-groups]
-dev = ["pytest>=8.0", "pytest-asyncio>=0.23"]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.23",
+    "ruff>=0.17.8",
+]
 
 [build-system]
 requires = ["hatchling"]
